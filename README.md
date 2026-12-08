@@ -32,7 +32,7 @@
 <img align="right" src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="400" height="170"/>
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working as Data Analyst in Mindsprint
+- 🔭 I’m currently working as Data Engineer in GainWell Technology
 - 🌱 I’m currently learning full stack Data Science
 - 🥅 2024 Goals: Learn more about fullstack Data Science
 - ⚡ Fun fact: I love to dance and play guitar
