@@ -34,7 +34,7 @@ Here are some ideas to get you started:
 
 - 🔭 I’m currently working as Data Engineer in GainWell Technology
 - 🌱 I’m currently learning full stack Data Science
-- 🥅 2024 Goals: Learn more about fullstack Data Science
+- 🥅 2027 Goals: Learn more about AI & Data Engineering
 - ⚡ Fun fact: I love to dance and play guitar
 
 <!-- ### Connect with me:
